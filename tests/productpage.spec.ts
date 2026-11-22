@@ -8,11 +8,11 @@ test.beforeEach(async ({ loginPage }) => {
  
  });
 //common tests:
- test.skip('Comp logo exists on product page', async ({ basePage }) => {
-    expect(await basePage.isLogoVisible()).toBeTruthy();
+//  test.skip('Comp logo exists on product page', async ({ basePage }) => {
+//     expect(await basePage.isLogoVisible()).toBeTruthy();
    
  
- });
+//  });
 
  test('footers exists on product page', async ({ basePage }) => {
     expect(await basePage.getPageFootersCount()).toBe(16);
