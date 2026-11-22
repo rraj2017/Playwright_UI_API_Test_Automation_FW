@@ -81,7 +81,7 @@ pipeline {
                 echo "========================================="
                 dir('qa-tests') {
                     git url: 'https://github.com/rraj2017/Playwright_UI_API_Test_Automation_FW.git',
-                        branch: 'main'
+                        branch: 'master'
                     sh 'npm ci'
                     sh 'npx playwright install --with-deps chromium'
                 }
