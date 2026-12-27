@@ -83,13 +83,13 @@ jobs:
           retention-days: 1
 
       # Per-shard reportingLabs report (index.html + report.pdf + report.json — the JSON is what the merge reads)
-      - name: Upload shard reportingLabs report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: reporting-labs-shard-${{ matrix.shard }}
-          path: reporting-labs/
-          retention-days: 7
+      # - name: Upload shard reportingLabs report
+      #   if: always()
+      #   uses: actions/upload-artifact@v4
+      #   with:
+      #     name: reporting-labs-shard-${{ matrix.shard }}
+      #     path: reporting-labs/
+      #     retention-days: 7
 
   merge-reports:
     name: Merge All Reports
@@ -159,26 +159,26 @@ jobs:
           retention-days: 30
 
       # ─── MERGE REPORTINGLABS REPORT ────────────────────
-      # if: always() so this still runs when an Allure step above fails
-      - name: Download all reportingLabs reports
-        if: always()
-        uses: actions/download-artifact@v4
-        with:
-          path: all-reporting-labs           # one subfolder per shard: all-reporting-labs/reporting-labs-shard-1/ ...
-          pattern: reporting-labs-shard-*
+      # # if: always() so this still runs when an Allure step above fails
+      # - name: Download all reportingLabs reports
+      #   if: always()
+      #   uses: actions/download-artifact@v4
+      #   with:
+      #     path: all-reporting-labs           # one subfolder per shard: all-reporting-labs/reporting-labs-shard-1/ ...
+      #     pattern: reporting-labs-shard-*
 
-      - name: Merge reportingLabs report
-        if: always()
-        # @latest: one Timeline row per worker of every shard (0.6.14+), whatever version package-lock.json has
-        run: npx --yes reporting-labs@latest merge ./all-reporting-labs -o merged-reporting-labs
+      # - name: Merge reportingLabs report
+      #   if: always()
+      #   # @latest: one Timeline row per worker of every shard (0.6.14+), whatever version package-lock.json has
+      #   run: npx --yes reporting-labs@latest merge ./all-reporting-labs -o merged-reporting-labs
 
-      - name: Upload merged reportingLabs report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: merged-reporting-labs-report
-          path: merged-reporting-labs/
-          retention-days: 30
+      # - name: Upload merged reportingLabs report
+      #   if: always()
+      #   uses: actions/upload-artifact@v4
+      #   with:
+      #     name: merged-reporting-labs-report
+      #     path: merged-reporting-labs/
+      #     retention-days: 30
 
   publish-reports:
     name: Publish Reports to GitHub Pages
