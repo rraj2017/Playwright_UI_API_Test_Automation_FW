@@ -1,0 +1,74 @@
+[
+  {
+    id: 8747539,
+    name: 'Ritu Test API',
+    email: 'automation_1798397304864@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747538,
+    name: 'Schema test',
+    email: 'automation_1798397303855@opencart.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747536,
+    name: 'Ritu Test API Updated',
+    email: 'automation_1798397301403@open.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8747535,
+    name: 'Ritu Test API',
+    email: 'automation_1798397300528@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8746091,
+    name: 'Ravi Reddy',
+    email: 'ravi_reddy_62650@reddy.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8746090,
+    name: 'Rahul Kulkarni',
+    email: 'rahul_kulkarni_42725@verma.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8746089,
+    name: 'Aadhya Verma',
+    email: 'aadhya_verma_29359@pillai.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8746088,
+    name: 'Radha Kapoor',
+    email: 'radha_kapoor_96058@desai.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8746087,
+    name: 'Pooja Bhat',
+    email: 'pooja_bhat_73243@bose.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8746086,
+    name: 'Ravi Bhat',
+    email: 'ravi_bhat_30271@singh.example',
+    gender: 'male',
+    status: 'inactive'
+  }
+]
+200
+OK
