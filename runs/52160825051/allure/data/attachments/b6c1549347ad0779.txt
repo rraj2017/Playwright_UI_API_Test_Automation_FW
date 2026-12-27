@@ -1,0 +1,74 @@
+[
+  {
+    id: 8747556,
+    name: 'Schema test',
+    email: 'automation_1798400267560@opencart.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747554,
+    name: 'Ritu Test API Updated',
+    email: 'automation_1798400265358@open.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8747553,
+    name: 'Ritu Test API',
+    email: 'automation_1798400264243@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747550,
+    name: 'sam',
+    email: 'automation_1798399310906@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747548,
+    name: 'Schema test',
+    email: 'automation_1798399308294@opencart.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747546,
+    name: 'Ritu Test API Updated',
+    email: 'automation_1798399305382@open.com',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8747545,
+    name: 'Ritu Test API',
+    email: 'automation_1798399303583@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747540,
+    name: 'sam',
+    email: 'automation_1798397305434@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747538,
+    name: 'Schema test',
+    email: 'automation_1798397303855@opencart.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8747536,
+    name: 'Ritu Test API Updated',
+    email: 'automation_1798397301403@open.com',
+    gender: 'male',
+    status: 'inactive'
+  }
+]
+200
+OK
