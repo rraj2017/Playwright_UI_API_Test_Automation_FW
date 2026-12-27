@@ -15,16 +15,29 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 0,
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? '50%' : undefined,
-  reporter: [
-     ["list"],
-     ["html", {outputFolder: "reports/html-report", open: "never"}],
-     ["allure-playwright", {
-        outputFolder: "allure-results",
-        suiteTitle: true,
+  // reporter: [
+  //    ["list"],
+  //    ["html", {outputFolder: "reports/html-report", open: "never"}],
+  //    ["allure-playwright", {
+  //       outputFolder: "allure-results",
+  //       suiteTitle: true,
 
-     }],
+  //    }],
 
-  ],
+  // ],
+
+  reporter: process.env.CI
+    ? [
+      ["blob"],
+      ["html", { outputFolder: "reports/html-report", open: "never" }],
+      ["allure-playwright", { outputFolder: "allure-results", suiteTitle: true }]
+    ]
+    : [
+      ["blob", { outputDir: "blob-report" }],
+      ["list"],
+      ["html", { outputFolder: "reports/html-report", open: "never" }],
+      ["allure-playwright", { outputFolder: "allure-results", suiteTitle: true }]
+    ],
   timeout:60000, //for a single test
   expect: {timeout:10000},
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
